@@ -1,5 +1,5 @@
-* [Basic ](-#BasicExample)
-* [Numeric Only ](-#NumericOnly-)
+* [Basic ](#Basic)
+* [Numeric Only ](#Numeric-Only)
 * [Custom Character Set ](-#CustomCharSet-)
 * [Custom Character Set 2 ](-#CustomCharSet2-)
 * [6 sided Dice Roll ](-#DiceRoll6-)
@@ -9,7 +9,7 @@
 
 {anchor:BasicExample}
 ### Basic  
-{code:c#}
+```c#
 using System;
 using Brettski.PasswordGenerator
 
@@ -19,7 +19,7 @@ public string GeneratePassword()
     IPasswordGenerator pwgen = new PasswordGenerator();
     return pwgen.GeneratePassword():
 }
-{code:c#}
+```
 
 {anchor:NumericOnly}
 ### Numeric Only 
