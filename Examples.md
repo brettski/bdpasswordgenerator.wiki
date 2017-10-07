@@ -133,6 +133,7 @@ public List<string> GeneratePWList(int PasswordLength, int PasswordCount)
 
 
 ----
+<!--
 ### Template 
 ```c#
 using System;
@@ -144,3 +145,4 @@ public string GeneratePassword()
 
 }
 ```
+-->
