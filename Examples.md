@@ -1,13 +1,12 @@
-* [Basic ](#Basic)
-* [Numeric Only ](#Numeric-Only)
-* [Custom Character Set ](-#CustomCharSet-)
-* [Custom Character Set 2 ](-#CustomCharSet2-)
-* [6 sided Dice Roll ](-#DiceRoll6-)
-* [12 sided Dice Roll ](-#DiceRoll12-)
-* [Generate Password List ](-#GenPwList) ^^New^^
+* [Basic ](#basic)
+* [Numeric Only ](#numeric-only)
+* [Custom Character Set ](#custom-char-set)
+* [Custom Character Set 2 ](#custom-char-set-2)
+* [6 sided Dice Roll ](#6-sided-dice-roll)
+* [12 sided Dice Roll ](#12-sided-dice-roll)
+* [Generate Password List ](#generate-password-list)
 
 
-{anchor:BasicExample}
 ### Basic  
 ```c#
 using System;
@@ -21,9 +20,8 @@ public string GeneratePassword()
 }
 ```
 
-{anchor:NumericOnly}
 ### Numeric Only 
-{code:c#}
+```c#
 using System;
 using Brettski.PasswordGenerator
 
@@ -35,11 +33,10 @@ public string GeneratePassword()
     pwgen.UseNumeric = true;    // true is default, included for example
     return pwgen.GeneratePassword();
 }
-{code:c#}
+```
 
-{anchor:CustomCharSet}
 ### Custom Character Set 
-{code:c#}
+```c#
 using System;
 using Brettski.PasswordGenerator
 
@@ -51,11 +48,10 @@ public string GeneratePassword()
     pwgen.Numbers = @"23456789";    // UpperAlpha, LowerAlpha, Numbers, Punctuation, and Special
     return pwgen.GeneratePassword();
 }
-{code:c#}
+```
 
-{anchor:CustomCharSet2}
 ### Custom Character Set 2 
-{code:c#}
+```c#
 using System;
 using Brettski.PasswordGenerator
 
@@ -71,11 +67,10 @@ public string GeneratePassword()
     pwgen.UseSpecial = true;
     return pwgen.GeneratePassword();
 }
-{code:c#}
+```
 
-{anchor:DiceRoll6}
 ### 6 Sided Dice Roll 
-{code:c#}
+```c#
 using System;
 using Brettski.PasswordGenerator
 
@@ -88,11 +83,10 @@ public int RollSixSidedDie()
     pwgen.PasswordLength = 1;
     return (int)pwgen.GeneratePassword();
 }
-{code:c#}
+```
 
-{anchor:DiceRoll12}
 ### 12 Sided Dice Roll 
-{code:c#}
+```c#
 using System;
 using Brettski.PasswordGenerator
 
@@ -120,11 +114,10 @@ public int RollTwelveSidedDie()
     }
     return (int)roll;
 }
-{code:c#}
+```
 
-{anchor:GenPwList}
 ### Generate Password List
-{code:c#}
+```c#
 using System;
 using System.Collections.Generic;
 using Brettski.PasswordGenerator
@@ -134,14 +127,14 @@ public List<string> GeneratePWList(int PasswordLength, int PasswordCount)
     IPasswordGenerator pwgen = new PasswordGenerator():
     return pwgen.GeneratePasswordList(PasswordLength, PasswordCount);
 }
-{code:c#}
+```
+
 
 
 
 ----
-{anchor:template}
 ### Template 
-{code:c#}
+```c#
 using System;
 using Brettski.PasswordGenerator
 
@@ -150,4 +143,4 @@ public string GeneratePassword()
     IPasswordGenerator pwgen = new PasswordGenerator():
 
 }
-{code:c#}
+```
