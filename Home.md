@@ -2,6 +2,11 @@
 ### Product Description 
 Fast, flexible and lightweight password and random string generation library.
 
+## Getting Started
+* [Examples](Examples)
+* [Class Reference](Class-Reference)
+
+
 * The BD Password Generation Library uses System.Security.Cryptography.RNGCryptoServiceProvider() [MSDN](http://msdn.microsoft.com/en-us/library/system.security.cryptography.rngcryptoserviceprovider.aspx) for randomization.  
 * Character sets used for randomization may be fully customized with any Unicode values.  
 * Generate large random character strings.  Generate a 100,000 character random string in a few milliseconds.  
