@@ -39,11 +39,11 @@ public class PasswordGenerator
 ### Default Character Values
 | Name | Values | Enabled By Default |
 |------|------|------|
-| UPPER_ALPHA |  ABCDEFGHIJKLMNOPRSTUVWXYZ | True |
-| LOWER_ALPHA | abcdefghijklmnopqrstuvwxyz | True |
-| NUMBERS  | 0123456789 | True |
-| PUNCTUATION  | !.?:;(){}[]() | False |
-| SPECIAL | ~@#$%^&*_-+={"|"}\/';:<>," | False |
+| UPPER_ALPHA |  `ABCDEFGHIJKLMNOPRSTUVWXYZ` | True |
+| LOWER_ALPHA | `abcdefghijklmnopqrstuvwxyz` | True |
+| NUMBERS  | `0123456789` | True |
+| PUNCTUATION  | `!.?:;(){}[]()` | False |
+| SPECIAL | `~@#$%^&*_-+={"\|"}\/';:<>,"` | False |
 | {"DEFAULT_PASSWORD_LENGTH"} | 12 | Not Applicable |
 
 
